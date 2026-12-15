@@ -21,9 +21,6 @@
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 
-/* ============================================================
-   LIGHT - Wabi-Sabi Palette
-   ============================================================ */
 :root{
   --bg:#FAF8F5;
   --bg-soft:#F4F1EC;
@@ -51,9 +48,7 @@
   --t:cubic-bezier(.19,1,.22,1);
   --t-slow:cubic-bezier(.16,1,.3,1);
 }
-/* ============================================================
-   DARK - Night Wabi-Sabi
-   ============================================================ */
+
 [data-theme="dark"]{
   --bg:#151515;
   --bg-soft:#1A1A1A;
@@ -117,7 +112,6 @@ select option{background:var(--bg);color:var(--text)}
   z-index:10000;transition:width .15s linear;
 }
 
-/* ===== Demo Bar ===== */
 .demo-bar{
   position:fixed;bottom:0;left:0;right:0;z-index:1002;
   background:var(--ink);color:var(--bg);
@@ -138,7 +132,6 @@ select option{background:var(--bg);color:var(--text)}
 }
 .demo-close:hover{background:rgba(255,255,255,.15)}
 
-/* ===== Navbar ===== */
 .navbar{
   position:fixed;top:0;left:0;right:0;z-index:1000;
   padding:24px 0;
@@ -264,7 +257,6 @@ select option{background:var(--bg);color:var(--text)}
 }
 .mobile-nav a:last-child{border-bottom:none}
 
-/* ===== HERO ===== */
 .hero{
   position:relative;
   padding:200px 0 140px;
@@ -414,7 +406,6 @@ html[dir="ltr"] .btn-arrow:hover .arrow{transform:translateX(6px)}
   text-transform:uppercase;
 }
 
-/* Hero decorative circle */
 .hero-circle{
   position:absolute;
   top:30%;left:-10%;
@@ -436,7 +427,6 @@ html[dir="ltr"] .btn-arrow:hover .arrow{transform:translateX(6px)}
 }
 [data-theme="dark"] .hero-circle{border-color:var(--line-strong);opacity:.4}
 
-/* ===== Marquee ===== */
 .marquee{
   background:var(--ink);color:var(--bg);
   padding:28px 0;
@@ -463,7 +453,6 @@ html[dir="ltr"] .marquee-track{animation-name:marqueeLTR}
   font-size:14px;opacity:.7;
 }
 
-/* ===== Sections ===== */
 section{
   padding:160px 0;
   position:relative;
@@ -518,7 +507,6 @@ section{
 }
 .sec-head.center .sec-sub{max-width:520px}
 
-/* ===== Services ===== */
 .services{background:var(--bg)}
 .services-list{
   display:flex;flex-direction:column;
@@ -576,7 +564,6 @@ section{
 }
 html[dir="ltr"] .service-row:hover .row-arrow{transform:translateX(10px)}
 
-/* ===== About ===== */
 .about{background:var(--bg-soft)}
 .about-grid{
   display:grid;
@@ -666,7 +653,6 @@ html[dir="ltr"] .service-row:hover .row-arrow{transform:translateX(10px)}
 }
 .rating-note strong{font-weight:500;color:var(--text)}
 
-/* ===== Why ===== */
 .why{background:var(--bg)}
 .why-grid{
   display:grid;
@@ -706,7 +692,6 @@ html[dir="ltr"] .service-row:hover .row-arrow{transform:translateX(10px)}
   max-width:340px;
 }
 
-/* ===== Team ===== */
 .team{background:var(--bg-soft)}
 .team-grid{
   display:grid;
@@ -764,7 +749,6 @@ html[dir="ltr"] .service-row:hover .row-arrow{transform:translateX(10px)}
   line-height:1.85;
 }
 
-/* ===== Packages ===== */
 .packages{background:var(--bg)}
 .countdown-inline{
   display:flex;gap:32px;
@@ -920,7 +904,6 @@ html[dir="ltr"] .service-row:hover .row-arrow{transform:translateX(10px)}
 .pkg-btn:hover .arrow{transform:translateX(-8px)}
 html[dir="ltr"] .pkg-btn:hover .arrow{transform:translateX(8px)}
 
-/* ===== Gallery ===== */
 .gallery{background:var(--bg-soft)}
 .gallery-grid{
   display:grid;
@@ -981,7 +964,6 @@ html[dir="ltr"] .pkg-btn:hover .arrow{transform:translateX(8px)}
 }
 .gallery-dots span.active{background:var(--accent)}
 
-/* Lightbox */
 .lightbox{
   position:fixed;inset:0;
   background:rgba(20,20,20,.97);
@@ -1050,7 +1032,6 @@ html[dir="ltr"] .pkg-btn:hover .arrow{transform:translateX(8px)}
 }
 .lightbox-dots span.active{background:#F5F2ED}
 
-/* ===== Appointment ===== */
 .appointment{background:var(--bg)}
 .appointment-grid{
   display:grid;
@@ -1148,7 +1129,6 @@ html[dir="ltr"] .pkg-btn:hover .arrow{transform:translateX(8px)}
   letter-spacing:.05em;
 }
 
-/* ===== Reviews ===== */
 .reviews{background:var(--bg-soft)}
 .reviews-list{
   display:flex;flex-direction:column;
@@ -1214,7 +1194,6 @@ html[dir="ltr"] .pkg-btn:hover .arrow{transform:translateX(8px)}
 }
 .reviews-footer a:hover{opacity:.7}
 
-/* ===== Contact ===== */
 .contact{background:var(--bg)}
 .contact-grid{
   display:grid;
@@ -1289,7 +1268,6 @@ html[dir="ltr"] .pkg-btn:hover .arrow{transform:translateX(8px)}
 }
 .map-directions:hover{color:var(--accent);border-color:var(--accent)}
 
-/* ===== Footer ===== */
 footer{
   background:var(--bg-soft);
   padding:120px 0 130px;
@@ -1359,7 +1337,6 @@ footer .col a:hover{color:var(--accent)}
   text-transform:uppercase;
 }
 
-/* ===== Floating ===== */
 .float-whatsapp{
   position:fixed;bottom:80px;left:32px;z-index:999;
   width:52px;height:52px;
@@ -1391,7 +1368,6 @@ footer .col a:hover{color:var(--accent)}
   border-color:var(--text);
 }
 
-/* ===== Modal ===== */
 .modal-overlay{
   position:fixed;inset:0;
   background:rgba(20,20,20,.75);
@@ -1446,7 +1422,6 @@ footer .col a:hover{color:var(--accent)}
 }
 .modal-btn:hover{color:var(--accent);border-color:var(--accent)}
 
-/* ===== Reveal ===== */
 .reveal{
   opacity:0;
   transform:translateY(24px);
@@ -1454,7 +1429,6 @@ footer .col a:hover{color:var(--accent)}
 }
 .reveal.visible{opacity:1;transform:translateY(0)}
 
-/* ===== Responsive ===== */
 @media(max-width:1024px){
   .container{padding:0 32px}
   .hero{padding:160px 0 100px}
@@ -1537,7 +1511,6 @@ footer .col a:hover{color:var(--accent)}
   .rating-num{font-size:72px}
 }
 
-/* Properties - Wabi-Sabi style */
 .properties-sec{background:var(--bg);padding:120px 0;transition:background-color .7s}
 .properties-sec .sec-head{margin-bottom:64px}
 .search-box{background:var(--bg-soft);border:1px solid var(--line);padding:32px;margin-bottom:48px}
@@ -2807,8 +2780,6 @@ document.getElementById('cd-secs').textContent = String(Math.floor(d % 6e4 / 1e3
 }
 setInterval(updateCountdown, 1000); updateCountdown();
 
-
-/* Property Search */
 (function(){
   const cards = document.querySelectorAll('.property-card');
   const searchText = document.getElementById('searchText');
