@@ -21,9 +21,6 @@
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 
-/* ============================================================
-   LIGHT MODE - Heritage Palette
-   ============================================================ */
 :root{
   --bg:#F5EFE4;
   --bg-2:#EDE5D5;
@@ -61,9 +58,6 @@
   --t:cubic-bezier(.22,1,.36,1);
 }
 
-/* ============================================================
-   DARK MODE - Night Heritage
-   ============================================================ */
 [data-theme="dark"]{
   --bg:#1A1611;
   --bg-2:#211C15;
@@ -107,7 +101,7 @@ body{
   transition:background-color .5s ease,color .5s ease;
   position:relative;
 }
-/* Background Islamic Pattern */
+
 body::before{
   content:'';
   position:fixed;inset:0;z-index:0;pointer-events:none;
@@ -144,7 +138,6 @@ select option{background:var(--paper);color:var(--text)}
   box-shadow:0 0 12px rgba(212,175,106,.6);
 }
 
-/* ===== Ornamental Divider ===== */
 .ornament{
   display:flex;align-items:center;justify-content:center;
   gap:16px;margin:0 auto;
@@ -155,7 +148,6 @@ select option{background:var(--paper);color:var(--text)}
 }
 .ornament svg{width:24px;height:24px;fill:var(--gold);flex-shrink:0}
 
-/* ===== Demo Bar ===== */
 .demo-bar{
   position:fixed;bottom:0;left:0;right:0;z-index:1002;
   background:linear-gradient(90deg,var(--ink),var(--ink-2));
@@ -184,7 +176,6 @@ select option{background:var(--paper);color:var(--text)}
 }
 .demo-close:hover{background:rgba(245,239,228,.25)}
 
-/* ===== Navbar ===== */
 .navbar{
   position:fixed;top:0;left:0;right:0;z-index:1000;
   padding:16px 0;
@@ -301,7 +292,6 @@ select option{background:var(--paper);color:var(--text)}
 .mobile-nav a:last-child{border-bottom:none}
 .mobile-nav a:hover{background:var(--bg-2)}
 
-/* ===== HERO ===== */
 .hero{
   position:relative;
   padding:150px 0 100px;
@@ -431,7 +421,6 @@ select option{background:var(--paper);color:var(--text)}
   margin-top:8px;font-weight:600;letter-spacing:.6px;
 }
 
-/* Hero Visual - Arch Card */
 .hero-visual{
   position:relative;
   display:flex;align-items:center;justify-content:center;
@@ -503,7 +492,6 @@ select option{background:var(--paper);color:var(--text)}
 }
 .arch-bottom p{font-size:13px;color:rgba(255,252,245,.75);font-weight:500}
 
-/* Decorative corner ornaments */
 .arch-corner{
   position:absolute;width:30px;height:30px;
   border-color:var(--gold-2);border-style:solid;
@@ -514,7 +502,6 @@ select option{background:var(--paper);color:var(--text)}
 .arch-corner.bl{bottom:20px;left:20px;border-bottom-width:2px;border-left-width:2px}
 .arch-corner.br{bottom:20px;right:20px;border-bottom-width:2px;border-right-width:2px}
 
-/* ===== Marquee ===== */
 .marquee{
   background:var(--ink);color:var(--bg);
   padding:18px 0;overflow:hidden;white-space:nowrap;
@@ -539,7 +526,6 @@ html[dir="ltr"] .marquee-track{animation-name:marqueeLTR}
 .marquee-track span{display:inline-flex;align-items:center;gap:60px;color:var(--bg)}
 .marquee-track span::after{content:'◆';color:var(--gold);font-size:10px}
 
-/* ===== Sections ===== */
 section{padding:110px 0;position:relative;transition:background-color .4s}
 .sec-head{text-align:center;max-width:720px;margin:0 auto 72px}
 .sec-eyebrow{
@@ -567,7 +553,6 @@ section{padding:110px 0;position:relative;transition:background-color .4s}
 .sec-ornament{margin:32px auto 0;width:160px;height:20px}
 .sec-ornament svg{width:100%;height:100%;fill:var(--gold);opacity:.7}
 
-/* ===== Services ===== */
 .services{background:var(--bg-2)}
 .services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
 .service-card{
@@ -617,7 +602,6 @@ section{padding:110px 0;position:relative;transition:background-color .4s}
   position:relative;z-index:2;
 }
 
-/* ===== About ===== */
 .about{background:var(--bg)}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
 .about-content .sec-eyebrow{justify-content:flex-start}
@@ -703,7 +687,6 @@ section{padding:110px 0;position:relative;transition:background-color .4s}
 }
 .rating-note strong{color:#FFFCF5;font-weight:700}
 
-/* ===== Why ===== */
 .why{background:var(--bg-2)}
 .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
 .why-card{
@@ -744,7 +727,6 @@ section{padding:110px 0;position:relative;transition:background-color .4s}
 }
 .why-card p{color:var(--muted);font-size:14.5px;line-height:1.75}
 
-/* ===== Team ===== */
 .team{background:var(--bg)}
 .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .team-card{
@@ -794,7 +776,6 @@ section{padding:110px 0;position:relative;transition:background-color .4s}
 .team-role::before,.team-role::after{content:'◆';font-size:6px;margin:0 8px;opacity:.6}
 .team-bio{color:var(--muted);font-size:14.5px;line-height:1.75}
 
-/* ===== Packages ===== */
 .packages{background:var(--bg-2)}
 .countdown-wrap{
   display:flex;justify-content:center;gap:16px;flex-wrap:wrap;
@@ -926,7 +907,6 @@ section{padding:110px 0;position:relative;transition:background-color .4s}
 .pkg-btn:hover::before{left:150%}
 .pkg-btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(139,107,58,.5)}
 
-/* ===== Gallery ===== */
 .gallery{background:var(--bg)}
 .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .gallery-item{
@@ -963,7 +943,6 @@ section{padding:110px 0;position:relative;transition:background-color .4s}
 }
 .gallery-overlay p{color:var(--gold-2);font-size:13px;font-weight:600;letter-spacing:.5px}
 
-/* Lightbox */
 .lightbox{
   position:fixed;inset:0;background:rgba(26,22,17,.97);
   z-index:3000;display:none;align-items:center;justify-content:center;
@@ -1019,7 +998,6 @@ section{padding:110px 0;position:relative;transition:background-color .4s}
 }
 .lightbox-dots span.active{background:var(--gold-2)}
 
-/* ===== Appointment ===== */
 .appointment{
   background:linear-gradient(165deg,var(--ink),var(--ink-2));
   color:var(--bg);
@@ -1108,7 +1086,6 @@ section{padding:110px 0;position:relative;transition:background-color .4s}
   margin-top:6px;display:none;font-weight:600;
 }
 
-/* ===== Reviews ===== */
 .reviews{background:var(--bg-2)}
 .reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .review-card{
@@ -1178,7 +1155,6 @@ section{padding:110px 0;position:relative;transition:background-color .4s}
   box-shadow:var(--shadow);
 }
 
-/* ===== Map / Contact ===== */
 .contact{background:var(--bg)}
 .map-grid{
   display:grid;grid-template-columns:1fr 400px;
@@ -1257,7 +1233,6 @@ section{padding:110px 0;position:relative;transition:background-color .4s}
 .map-btn:hover::before{left:150%}
 .map-btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(139,107,58,.5)}
 
-/* ===== Footer ===== */
 footer{
   background:var(--ink);color:var(--bg);
   padding:88px 0 110px;
@@ -1337,7 +1312,6 @@ footer .bottom{
   font-size:13px;color:rgba(245,239,228,.55);
 }
 
-/* ===== Floating ===== */
 .float-whatsapp{
   position:fixed;bottom:80px;left:28px;z-index:999;
   width:62px;height:62px;border-radius:50%;
@@ -1363,7 +1337,6 @@ footer .bottom{
 .float-top.visible{opacity:1;visibility:visible}
 .float-top:hover{transform:translateY(-3px);color:var(--gold-deep);background:var(--gold);color:#FFFCF5}
 
-/* ===== Modal ===== */
 .modal-overlay{
   position:fixed;inset:0;
   background:rgba(45,36,25,.75);
@@ -1421,14 +1394,12 @@ footer .bottom{
 }
 .modal-btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(139,107,58,.5)}
 
-/* ===== Reveal ===== */
 .reveal{
   opacity:0;transform:translateY(30px);
   transition:opacity .9s var(--t),transform .9s var(--t);
 }
 .reveal.visible{opacity:1;transform:translateY(0)}
 
-/* ===== Responsive ===== */
 @media(max-width:1024px){
   .hero .container{grid-template-columns:1fr;gap:56px;text-align:center}
   .hero-lead{margin-inline:auto}
@@ -1514,7 +1485,6 @@ footer .bottom{
   .countdown-num{font-size:22px}
 }
 
-/* Properties - Heritage style */
 .properties-sec{background:var(--bg);padding:100px 0;transition:background-color .5s}
 .properties-sec .sec-head{margin-bottom:48px}
 .search-box{background:var(--paper);border:1.5px solid var(--line);border-radius:8px;padding:28px;margin-bottom:40px;box-shadow:var(--shadow)}
@@ -2697,7 +2667,6 @@ document.getElementById('cd-secs').textContent = String(Math.floor(d % 6e4 / 1e3
 setInterval(updateCountdown, 1000); updateCountdown();
 
 
-/* Property Search */
 (function(){
   const cards = document.querySelectorAll('.property-card');
   const searchText = document.getElementById('searchText');
